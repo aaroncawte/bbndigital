@@ -10,7 +10,7 @@
       "automergeStrategy": "merge-commit"
     },
     {
-      "matchPackageNames": ["@types/node"],
+      "matchPackageNames": ["@types/node", "oxfmt", "oxlint"],
       "matchUpdateTypes": ["minor"],
       "automerge": true,
       "automergeStrategy": "merge-commit"
