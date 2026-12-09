@@ -40,7 +40,7 @@
     "@types/react": "19.3.3",
     "@types/rss": "^0.0.32",
     "eslint-plugin-simple-import-sort": "^14.0.0",
-    "oxfmt": "^0.80.0",
+    "oxfmt": "^0.82.0",
     "oxlint": "^1.93.0",
     "oxlint-tsgolint": "^7.0.2007"
   }
