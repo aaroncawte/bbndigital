@@ -31,7 +31,7 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "rss": "^1.2.2",
-    "typescript": "^5.0.4"
+    "typescript": "^7.0.0"
   },
   "devDependencies": {
     "@pandacss/dev": "^2.5.0",
